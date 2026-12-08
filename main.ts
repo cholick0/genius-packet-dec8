@@ -8,7 +8,7 @@ import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const ENTRY =
-  "Spoon over mayu — garlic fried slowly in oil to mahogany-black — and the thin broth turns smoky-sweet and ramen-deep, black droplets slicking each steaming strand.";
+  "Whisk in a teaspoon of mayu, garlic fried slowly in oil to mahogany-black, and the thin broth turns smoky-sweet and ramen-deep, black droplets slicking each steaming strand.";
 
 function validateGate(text: string): void {
   // Gate: UTF-8 text of 1 to 180 characters, not only white space.
